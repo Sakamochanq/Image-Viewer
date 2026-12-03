@@ -1,4 +1,5 @@
-﻿using System;
+﻿using IV.Forms;
+using System;
 using System.Drawing;
 using System.Windows.Forms;
 
@@ -547,16 +548,10 @@ namespace ImageViewer
 
         private void ShowCreditsButton_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Development by ImagingSolAkira " +
-                "\r\n\r\n https://imagingsolution.net/program/csharp/image-file-viewer/ " +
-                "\r\n\r\n Redecompile by Sakamochanq " +
-                "\r\n\r\n Changelog: " +
-                "\r\n - 最前面表示の追加 " +
-                "\r\n - クレジットの表示 " +
-                "\r\n - Costura.Fodyの実装 " +
-                "\r\n - アフィン変換を拡大/縮小時に固定 " +
-                "\r\n - 画像位置のリセットを実装" +
-                "\r\n - 再起動の実装", "IV v1.1.0.3", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+            using(var about = new About())
+            {
+                about.ShowDialog();
+            }
         }
 
         private void ResetButton_Click(object sender, EventArgs e)
