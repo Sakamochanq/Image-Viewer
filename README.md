@@ -98,7 +98,8 @@
 
 ### License
 
-Copyright (c) Imaging Solution 2026
+- Copyright (c) Imaging Solution 2026  
+  - [https://github.com/ImagingSolution/ImageViewer](https://github.com/ImagingSolution/ImageViewer)
 
 <br>
 
